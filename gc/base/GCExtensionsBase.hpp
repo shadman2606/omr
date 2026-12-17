@@ -1713,7 +1713,8 @@ public:
 		, scavengerRsoScanUnsafe(false)
 		, cacheListSplit(0)
 		, cacheListSplitForced(false)
-		, enableUnifiedAbort(true)
+		/* disable by default for Jenkins testing */
+		, enableUnifiedAbort(false)
 #if defined(OMR_GC_CONCURRENT_SCAVENGER)
 		, softwareRangeCheckReadBarrier(false)
 		//, softwareRangeCheckReadBarrierForced(false)
